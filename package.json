@@ -54,7 +54,7 @@
     "autoprefixer": "^10.4.0",
     "postcss": "^8.4.0",
     "@next/bundle-analyzer": "^14.2.0",
-    "lighthouse": "^12.0.0"
+    "lighthouse": "^13.9.1"
   },
   "keywords": [
     "multiversx",
